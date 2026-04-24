@@ -1,0 +1,8 @@
+nodeName: "your-k3s-node-name"
+storageClass: "manual"
+
+volumes: {}
+  # home-assistant:
+  #   path: "/mnt/data/hass"
+  #   size: "5Gi"
+  #   reclaimPolicy: "Delete" # Optional override

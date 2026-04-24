@@ -1,0 +1,18 @@
+{{- range $name, $config := .Values.volumes }}
+{{- if $config.createPvc }}
+---
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: {{ $name }}
+  namespace: {{ $config.namespace | default $name }}
+spec:
+  storageClassName: {{ $.Values.storageClass | default "manual" }}
+  volumeName: {{ $name }}
+  accessModes:
+    - ReadWriteOnce
+  resources:
+    requests:
+      storage: {{ $config.size | default "10Gi" }}
+{{- end }}
+{{- end }}

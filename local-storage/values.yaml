@@ -6,3 +6,5 @@ volumes: {}
   #   path: "/mnt/data/hass"
   #   size: "5Gi"
   #   reclaimPolicy: "Delete" # Optional override
+  #   namespace: home-assistant # default vol name
+  #   createPvc: false

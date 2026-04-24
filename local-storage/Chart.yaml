@@ -1,0 +1,4 @@
+apiVersion: v2
+name: local-storage
+description: A simple chart to loop through and create local PVs
+version: 0.1.0
